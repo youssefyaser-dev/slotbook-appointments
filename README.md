@@ -17,7 +17,7 @@ Appointment booking service: a REST API and an installable, mobile-first web app
 ## Run
 
 ```bash
-npm run seed        # demo clinic data, http://localhost:3300
+npm run seed        # sample clinic data, http://localhost:3300
 npm start           # empty database
 npm test
 ```
@@ -45,7 +45,7 @@ curl -XPOST localhost:3300/api/bookings -H 'content-type: application/json' \
 ## Layout
 
 ```
-server/   http server and routes, SQLite schema, pure slot maths, demo seed
+server/   http server and routes, SQLite schema, pure slot maths, sample seed
 public/   web app (no build step), service worker, manifest, icon
 test/     node:test suites for slot maths and the API
 ```
@@ -54,4 +54,4 @@ test/     node:test suites for slot maths and the API
 
 ## Limits
 
-Single clinic, single time zone (UTC on the server), no payments and no reminders. Demo names and data are fictional.
+Single clinic, single time zone (UTC on the server), no payments and no reminders. Sample names and data are fictional.
